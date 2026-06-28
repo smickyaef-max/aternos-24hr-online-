@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "accountable-smp.aternos.me",
+    "ip": "accoun.aternos.me",
     "port": 18542,
     "version": "1.20.1",
     "try-creative": false
